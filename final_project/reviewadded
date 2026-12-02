@@ -1,0 +1,2 @@
+$ curl -s -b cookies.txt -X PUT "localhost:5000/customer/auth/review/1?review=An%20excellent%20and%20powerful%20book"
+{"message":"The review for the book with ISBN 1 has been added/updated.","reviews":{"user1":"An excellent and powerful book"}}
